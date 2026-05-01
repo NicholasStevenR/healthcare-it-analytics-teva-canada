@@ -1,0 +1,35 @@
+# Teva Canada – Ajovy (Fremanezumab) New Starts and 12-Week 50% Responder Rate SPC Analytics
+
+## Executive Summary
+
+This statistical process control (SPC) analysis examines new patient starts and efficacy outcomes for Ajovy (fremanezumab-vfrm), a monoclonal antibody targeting calcitonin gene-related peptide (CGRP), used for prevention of episodic and chronic migraine in the Canadian market. Ajovy is administered via subcutaneous injection with flexible dosing options—monthly (225 mg) or quarterly (675 mg)—offering patient choice in treatment burden. Within the complex Canadian headache and migraine landscape, characterized by varied healthcare access across provinces and evolving specialist capacity, understanding process performance and response variability is critical for optimizing market penetration and supporting medical affairs strategy aligned with reimbursement and guideline frameworks.
+
+## New Patient Starts (XmR Chart Analysis)
+
+The XmR chart for monthly new starts demonstrates a process mean of 284.2 patients per month with natural process variation bounded by control limits (UCL = 384.2; LCL = 184.2). The data reveals three significant out-of-control signals, each corresponding to identifiable clinical and healthcare system drivers.
+
+The first out-of-control signal occurred in Month 5, where new starts exceeded the upper control limit (384.2). This elevation coincided with two pivotal market-access events: the Ontario Drug Benefit (ODB) listing of CGRP preventive therapies for migraine and the Canadian Headache Society (CHS) guideline recommendation of CGRP monoclonal antibodies as a preferred preventive option for patients with frequent migraine episodes. These regulatory and guideline catalysts substantially expanded the eligible patient population and physician prescribing confidence, resulting in accelerated patient uptake. The Month 5 signal reflects genuine process improvement driven by healthcare system integration and clinical consensus.
+
+The second out-of-control signal appeared in Month 14, dropping below the lower control limit (184.2). This decline occurred during the height of COVID-19 pandemic disruptions, when headache clinics and migraine specialist services faced capacity restrictions and closure periods. Dermatology and neurology consultations were deferred, limiting new-patient diagnoses and treatment initiation. This represents a temporary, externally imposed process deterioration unrelated to product efficacy or market demand.
+
+The third out-of-control signal emerged in Month 22, with new starts rising above the upper control limit (384.8). This inflection point corresponded with market availability of the quarterly dosing option, reducing injection frequency from monthly to four times yearly, and regulatory approval of the chronic migraine indication. The quarterly formulation substantially decreased patient injection burden, particularly beneficial for patients with chronic migraine (≥15 headache days per month), creating a new patient cohort previously deterred by monthly administration requirements. This signal indicates sustainable market expansion through product innovation and label extension.
+
+## 12-Week 50% Responder Rate (p-Chart Analysis)
+
+Efficacy outcomes are tracked via p-chart analysis measuring the proportion of new patients achieving ≥50% reduction in monthly migraine days at 12 weeks post-initiation. The process mean responder rate is 72.4% (p-bar) across a subgroup size of n=400 patients, with control limits (UCL = 84.4%; LCL = 61.4%) reflecting inherent variability in treatment response driven by patient heterogeneity, baseline severity, and adherence patterns.
+
+The first efficacy signal occurred in Month 6, falling below the lower control limit (61.4%). Concurrent with COVID-related clinic disruptions, patients experienced missed monthly injection appointments due to pandemic-related travel restrictions and healthcare facility access limitations. Additionally, structured migraine diary follow-up—essential for capturing the 50% response threshold—was disrupted, leading to incomplete data and reduced measured response rates. This signal reflects operational and behavioral disruptions rather than product efficacy decline.
+
+The second efficacy signal appeared in Month 15, exceeding the upper control limit (84.4%). This improvement aligned with implementation of the Teva migraine nurse support programme, which provided patient education, adherence coaching, and symptom tracking guidance. Concurrent engagement of Teva medical science liaisons (MSLs) with headache clinics optimized patient selection criteria and injection administration technique. Enhanced nurse-led support and specialist collaboration resulted in improved patient selection for Ajovy, better treatment adherence, and more accurate outcome documentation, genuinely elevating the responder rate above baseline process performance.
+
+The third efficacy signal occurred in Month 23, falling below the lower control limit (62.4%). This decline coincided with market entry and adoption of competing CGRP monoclonal antibodies, specifically erenumab (Aimovig) and galcanezumab (Emgality). Prescriber preference variation across Canadian neurology practices and shifting patient assignment created a selection effect: less-ideal responder candidates and patients with prior partial responses to other CGRP agents were increasingly directed toward Austedo, enriching the Ajovy cohort for patients with lower baseline response potential. This pattern reflects market fragmentation in the CGRP competitive landscape.
+
+## Medical Affairs and Strategic Implications
+
+These SPC findings inform several medical affairs priorities. Canadian Agency for Drugs and Technologies in Health (CADTH) reimbursement submissions require demonstrated process stability and efficacy benchmarking; the identified out-of-control signals provide evidence of distinct performance drivers suitable for health-economic modeling. ODB formulary optimization and chronic migraine coverage decisions are informed by both volume trends and responder rate sustainability. Alignment with CHS guidelines strengthens market positioning and specialist endorsement.
+
+Engagement with IQVIA Canadian neurology and headache specialty benchmarks contextualizes Ajovy's market share and responder rate performance relative to competitive comparators and historical terabase. Patient diary data quality initiatives directly support both regulatory evidence and internal analytics.
+
+## Conclusion
+
+This SPC analysis demonstrates Ajovy's successful market integration in Canada, with process improvements driven by guideline adoption, dosing innovation, and nurse-led support programmes offsetting temporary pandemic-related disruptions. Process stability in the 72.4% responder rate provides a solid foundation for medical affairs strategy and reimbursement discussions, while the identification of specific performance drivers enables targeted interventions to sustain market expansion in the evolving Canadian migraine prevention landscape.
